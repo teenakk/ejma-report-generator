@@ -1,0 +1,184 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace; 
+  font-size: 11px;
+  color: #000;
+  background: #fff;  
+  border: none !important; 
+  outline: none !important;        
+}
+
+
+/* Report Header */
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+
+.report-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+.report-logo img {
+  height: 40px;
+}
+
+
+
+/* Section Block */
+.section-block {
+  border: 3px solid #000;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  font-size: 12px;
+  background: #fff;
+  padding: 1px;
+  padding-left: 3px;
+  border-bottom: 2px solid #000;
+  text-align: left;
+}
+
+
+
+/* Shared Table Styles */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.report-table td,
+.report-table th {
+  border: 1px solid #bbb;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* Remove double-borders at section edges */
+.report-table td:first-child { border-left: none; }
+.report-table td:last-child  { border-right: none; }
+.report-table tr:last-child td { border-bottom: none; }
+.report-table tr:first-child td { border-top: none; }
+.report-table th { border-top: none; }
+
+
+/* Cell type helpers */
+.label-cell {
+  color: #000;
+  min-width: 120px;
+}
+
+.value-cell {
+  font-weight: normal;
+  min-width: 60px;
+  text-align: left;
+  padding-left: 4px;
+}
+
+.divider-cell {
+  width: 20px !important;
+  background: #fff;
+  border-left: 1px solid #aaa !important;
+  border-right: 1px solid #aaa !important;
+  padding: 0 !important;
+  
+}
+
+/*  Contact Table  */
+.contact-table .label-cell {
+  width: 90px;
+  color: #000;
+
+}
+
+.contact-table .split-left {
+  border-right: 1px solid #aaa;
+}
+
+.contact-table .split-right-label {
+  color: #444;
+  width: 90px;
+}
+
+/*  Params / Dimensions Table  */
+.params-table .label-cell,
+.dimensions-table .label-cell {
+  width: 36%;
+}
+
+/* ---------- Thermal Movement Table ---------- */
+.thermal-table th {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: normal;
+  text-align: center;
+  background: #f8f8f8;
+  font-size: 10px;
+}
+
+.condition-header {
+  text-align: center !important;
+  border-bottom: 1px solid #aaa !important;
+}
+
+
+/*  Result / Summary Table */
+.result-table {
+  font-size: 10px;
+}
+
+.result-table .factor-symbol {
+  font-weight: bold;
+  width: 32px;
+}
+
+.result-table .description-cell {
+  white-space: normal;    
+  max-width: 320px;
+  line-height: 1.4;
+  padding: 3px 6px;
+}
+
+.result-table .condition-cell {
+  font-size: 9.5px;
+  min-width: 70px;
+}
+
+/* Evaluation */
+.evaluation-text {
+  padding: 5px 6px;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+
+/* Print  */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 15mm 12mm;
+  }
+
+  html, body {
+    width: 210mm;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+}
